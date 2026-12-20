@@ -1,5 +1,4 @@
 import fs from 'fs';
-import fetch from 'node-fetch';
 
 const HEROES_URL = 'https://api.deadlock-api.com/v1/assets/heroes';
 const ITEMS_URL = 'https://api.deadlock-api.com/v1/assets/items';
